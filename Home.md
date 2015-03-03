@@ -21,7 +21,7 @@ All document view models inherit the `DocumentViewModel` class. To open a new do
 ### See a documents navigation history
 Documents show a breadcrumb style navigation history. Click a link and jump back to the document you came from.
 
-![Alt text](/README-images/navigation-history.png?raw=true "Navigation history")
+![](https://github.com/grantcolley/origin/raw/master/README-images/navigation-history.png)
 
 
 
@@ -84,7 +84,7 @@ When saving a document by clicking the Save button in the toolbar, Save is calle
 ### Indicate when a document has been modified
 The `ViewModelBase` class supports property change notification via the method `OnPropertyChanged(string propertyName, bool isDirty = false)`. Passing true to the isDirty parameter will show a “Dirty” indicator as a red asterisk on the document or modal window. Calling inherited method `ResetStatus()` will clear the indicator. 
 
-![Alt text](/README-images/document-dirty.png?raw=true "Is Dirty indicator")
+![](https://github.com/grantcolley/origin/raw/master/README-images/document-dirty.png)
 
 
 
@@ -101,7 +101,7 @@ To show messages in the document footer call inherited method `ShowMessage(Messa
             ShowMessage(message, true);
 ```
 
-![Alt text](/README-images/document-messages.png?raw=true "Document messages")
+![](https://github.com/grantcolley/origin/raw/master/README-images/document-messages.png)
 
 
 
@@ -125,14 +125,16 @@ To show a message box call inherited method `ShowMessageBox(MessageBoxSettings m
             var result = ShowMessageBox(messageBoxSettings);
 ```
 
-![Alt text](/README-images/message-box.png?raw=true "Message Box")
+![](https://github.com/grantcolley/origin/raw/master/README-images/message-box.png)
 
 
 
 ### Show unhandled exceptions
 Unhandled exceptions are ugly. The error message is displayed along with the stack trace and the ability to copy the message and stack trace to the clipboard to be pasted in an email to somebody to look at.
 
-![Alt text](/README-images/unhandled-exceptions.png?raw=true "Unhandled Exception")
+![](https://github.com/grantcolley/origin/raw/master/README-images/unhandled-exceptions.png)
+
+
 
 ### Obtain a handle on open view models
 Probably best explained with an example, the following code illustrates how to populate a list of open document view models. Note the `FindDocumentViewModel` class allows you to specify a _NavigationId_ for returning a specific document view model, or the _ModuleName_ for returning all open document view models for the module. If you do not specify _NavigationId_ or _ModuleName_ then all open document view models will be returned.
