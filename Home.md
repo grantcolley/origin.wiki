@@ -2,6 +2,7 @@
 
 ## How To
 
+
 ### Open a new document and pass parameters to it
 All document view models inherit the `DocumentViewModel` class. To open a new document call the inherited method `PublishDocument(NavigationSettings navigationSettings)`, passing a `NavigationSettings` object containing information about the target view, document title and parameter.
 
@@ -165,3 +166,6 @@ Probably best explained with an example, the following code illustrates how to p
 
 ### Hide the main application toolbar
 The toolbar has a Save, Save All and Refresh buttons. If you don't want to use them but would rather implement your own in your document view model then you can hide the toolbar. Toggle the toolbar on/off by setting the `IsShellToolBarVisible` attribute in the _App.config_ file in the **DevelopmentInProgress.Origin** project.
+
+![](https://github.com/grantcolley/origin/raw/master/README-images/toolbar.png)
+
